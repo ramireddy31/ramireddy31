@@ -4,7 +4,7 @@ Second-year B.Sc. (Hons.) Computer Science student at **BITS Pilani**, building 
 
 ## What I work with
 
-**JavaScript · React · Node.js · Express · MongoDB · MySQL · Java · HTML/CSS · REST APIs**
+**JavaScript · React · Node.js · Express · MongoDB · MySQL · Java · Python · SQL · HTML/CSS · REST APIs**
 
 ## Projects
 
@@ -17,10 +17,17 @@ Second-year B.Sc. (Hons.) Computer Science student at **BITS Pilani**, building 
 
 ## Open source
 
-- [stdlib-js/stdlib#17682](https://github.com/stdlib-js/stdlib/pull/17682): docs fix for a broken link (open, awaiting review)
-- Zulip: pull request under review
+**Merged**
 
-I'm looking for beginner-friendly issues in JavaScript, TypeScript and Java projects, and I'm preparing for Google Summer of Code.
+- [checkstyle/checkstyle#23591](https://github.com/checkstyle/checkstyle/pull/23591): converted the XPath queries in the `JavadocMethod` regression test to Java text blocks
+- [checkstyle/checkstyle#23560](https://github.com/checkstyle/checkstyle/pull/23560): same conversion for the `MethodCount` regression test
+
+**In review**
+
+- [zulip/zulip#41006](https://github.com/zulip/zulip/pull/41006): live-update @-mentions when a user changes their name
+- [stdlib-js/stdlib#17682](https://github.com/stdlib-js/stdlib/pull/17682): fix a broken link in the docs
+
+I'm focusing on [Checkstyle](https://github.com/checkstyle/checkstyle) (Java) and preparing for Google Summer of Code.
 
 ## Say hi
 
